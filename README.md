@@ -18,19 +18,18 @@ Understanding these trends helps raise awareness about air quality and its healt
 
 ---
 
-## Screenshots
+## Dataset
 
-**Example Images:**
-- Yearly trends
-- Monthly trends
-- Top 10 states per pollutant
-- Correlation heatmap
-- Animated pollutant GIFs
-- Interactive NO₂ map
+The datasets used in this project are **too large to be hosted on GitHub** (each ~380–390 MB, exceeding GitHub's 100 MB file size limit).  
 
-*(Replace with actual screenshots if available)*
+**Files used in this project:**
+- `cleaned_air_quality.csv`
+- `global_air_pollution_dataset.csv`
 
----
+### How to obtain the datasets
+
+1. The datasets can be downloaded externally from [ Kaggle]  
+2. Once downloaded, place the CSV files in the `data/` folder:
 
 ## Installation
 
